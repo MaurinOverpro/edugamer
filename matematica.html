@@ -3,6 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="theme-color" content="#0a0e17">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="EduGamer">
     <title>Matematica DSA - EduGamer</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
@@ -80,9 +89,10 @@
             .thousand-block { width: 100px; height: 100px; }
             .thousand-block::before { font-size: 20px; }
             .hundred-block { width: 70px; }
-            .btn-calc { height: 38px; font-size: 1rem; }
+            .btn-calc { height: 48px; font-size: 1.1rem; }
             .tabs-container { flex-wrap: wrap; height: auto !important; padding-bottom: 4px; }
-            .tab-btn { flex: 1 1 30%; font-size: 0.8rem !important; padding: 6px !important; }
+            .tab-btn { flex: 1 1 30%; font-size: 0.8rem !important; padding: 6px !important; min-height: 48px; }
+            .tabs-container > a { min-height: 48px; }
         }
     </style>
     <link href="theme.css" rel="stylesheet">

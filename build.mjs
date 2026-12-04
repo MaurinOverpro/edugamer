@@ -84,7 +84,7 @@ for (const file of htmlFiles) {
 console.log(`▸ ${htmlFiles.length} HTML trasformati (${babelBlocks} blocchi JSX precompilati).`);
 
 // --- 3. Copia asset ---
-const assetExt = ['.js', '.css', '.jpg', '.jpeg', '.png', '.ico', '.svg', '.webp', '.gif'];
+const assetExt = ['.js', '.css', '.jpg', '.jpeg', '.png', '.ico', '.svg', '.webp', '.gif', '.webmanifest'];
 const skipFiles = new Set(['build.mjs', 'tailwind.config.js']);
 for (const f of fs.readdirSync(root)) {
   const full = path.join(root, f);
@@ -96,6 +96,8 @@ for (const f of fs.readdirSync(root)) {
 fs.cpSync(path.join(root, 'fonts'), path.join(outDir, 'fonts'), { recursive: true });
 // immagini (ritratti dei personaggi, ecc.)
 if (fs.existsSync(path.join(root, 'img'))) fs.cpSync(path.join(root, 'img'), path.join(outDir, 'img'), { recursive: true });
+// icone dell'app (manifest, home screen, favicon)
+if (fs.existsSync(path.join(root, 'icons'))) fs.cpSync(path.join(root, 'icons'), path.join(outDir, 'icons'), { recursive: true });
 console.log('▸ Asset copiati (game-system.js, font, immagini).');
 
 console.log('\n✅ Build completata in docs/  →  pronta per GitHub Pages.');
